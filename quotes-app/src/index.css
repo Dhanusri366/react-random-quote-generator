@@ -1,0 +1,43 @@
+body{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container{
+  box-shadow: 3px 5px 5px black;
+  background-color: rgb(238, 215, 249);
+  width: 400px;
+  height: 200px;
+  padding: 40px;
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content:center ;
+   border-radius: 15px;
+}
+.quote-container{
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(253, 250, 255);
+  padding:10px 20px;
+  margin-bottom: 10px;
+  border-radius: 15px;
+}
+.quote{
+  font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.author{
+  align-self:flex-end;
+}
+button{
+  background-color: rgb(190, 30, 244);
+  padding:5px 15px;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  
+}
+button:hover{
+  background-color:rgb(120, 16, 154) ;
+}
